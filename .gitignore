@@ -1,0 +1,74 @@
+# See help.github.com for more about ignoring files.
+
+# --- Dependencies ---
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# --- Next.js / Production ---
+/.next/
+/out/
+/build
+/dist
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- Testing ---
+/coverage
+.nyc_output
+
+# --- Environment & Secrets ---
+# Ignore all actual secrets, but allow .env.example templates
+.env
+.env*.local
+.env.development
+.env.production
+.env.test
+.sentryclirc
+
+# --- Editor / IDE Settings ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# --- OS Specific ---
+.DS_Store
+.DS_Store?
+._*
+Thumds.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Logs & Debugging ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+logs/
+*.log
+
+# --- Database & Storage ---
+*.db
+*.sqlite
+/public/uploads/
+.vercel
+
+# --- Tooling Artifacts ---
+.cache/
+.storybook-static/
+.eslintcache
+.stylelintcache
+parcel-cache/
