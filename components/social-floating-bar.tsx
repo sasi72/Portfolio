@@ -57,7 +57,7 @@ export function SocialFloatingBar() {
 
           {/* Resume Download */}
           <a
-            href="/resume.pdf"
+            href="/Sasidharan_Resume.pdf"
             download="Sasidharan_Resume.pdf"
             className="group relative p-3 rounded-full hover:bg-accent/10 transition-all text-muted-foreground hover:text-accent"
           >
